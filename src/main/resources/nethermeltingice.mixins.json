@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hbop.nethermeltingice.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "M_Blocks",
+    "M_IceBlock"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
